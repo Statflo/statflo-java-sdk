@@ -34,7 +34,7 @@ import java.util.List;
  * RcsAgent
  */
 
-@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:22:16.373722531Z[Etc/UTC]")
+@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:26:04.518221901Z[Etc/UTC]")
 
 public class RcsAgent {
   @SerializedName("id")
