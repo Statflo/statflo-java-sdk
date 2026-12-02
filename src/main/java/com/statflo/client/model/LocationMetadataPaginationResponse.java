@@ -29,7 +29,7 @@ import java.util.List;
  * LocationMetadataPaginationResponse
  */
 
-@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:26:04.518221901Z[Etc/UTC]")
+@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:28:36.884198491Z[Etc/UTC]")
 
 public class LocationMetadataPaginationResponse {
   @SerializedName("items")

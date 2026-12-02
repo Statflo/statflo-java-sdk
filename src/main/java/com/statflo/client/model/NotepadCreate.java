@@ -26,7 +26,7 @@ import java.time.OffsetDateTime;
  * NotepadCreate
  */
 
-@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:26:04.518221901Z[Etc/UTC]")
+@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-02T22:28:36.884198491Z[Etc/UTC]")
 
 public class NotepadCreate {
   @SerializedName("content")
