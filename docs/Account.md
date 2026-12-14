@@ -46,7 +46,6 @@ Name | Type | Description | Notes
 **preferredCarrierId** | **Integer** |  |  [optional]
 **oldBan** | **String** |  |  [optional]
 **customerBusinessUnitCustomerId** | **String** |  |  [optional]
-**brandId** | **Integer** |  |  [optional]
 **seatType** | **String** |  |  [optional]
 **rptBu** | **String** |  |  [optional]
 **recordOwned** | **Boolean** |  |  [optional]

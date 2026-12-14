@@ -15,6 +15,7 @@ Name | Type | Description | Notes
 **province** | **String** |  |  [optional]
 **postalCode** | **String** |  |  [optional]
 **carrier** | [**Carrier**](Carrier.md) |  | 
+**csContactSlack** | **String** |  |  [optional]
 **permissions** | [**List&lt;Permission&gt;**](Permission.md) |  | 
 **dealerFeatures** | [**List&lt;DealerAllowedFeature&gt;**](DealerAllowedFeature.md) |  | 
 **features** | **List&lt;Integer&gt;** |  | 
