@@ -29,7 +29,7 @@ import java.util.List;
  * EmailActivityPaginationResponse
  */
 
-@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-15T21:14:20.883538648Z[Etc/UTC]")
+@javax.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2026-12-15T21:15:33.061970535Z[Etc/UTC]")
 
 public class EmailActivityPaginationResponse {
   @SerializedName("items")
