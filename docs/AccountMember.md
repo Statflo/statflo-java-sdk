@@ -62,3 +62,5 @@ Name | Type | Description | Notes
 **subscriberId** | **String** |  |  [optional]
 **portInCarrierId** | **Integer** |  |  [optional]
 **portInCarrierName** | **String** |  |  [optional]
+**createdAt** | [**OffsetDateTime**](OffsetDateTime.md) |  |  [optional]
+**dateUpdated** | [**OffsetDateTime**](OffsetDateTime.md) |  |  [optional]
