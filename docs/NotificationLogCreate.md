@@ -13,6 +13,7 @@ Name | Type | Description | Notes
 **entity** | **String** |  |  [optional]
 **entityId** | **Object** |  |  [optional]
 **externalId** | **String** |  |  [optional]
+**appId** | **String** |  |  [optional]
 **deliveredAt** | [**OffsetDateTime**](OffsetDateTime.md) |  |  [optional]
 **createdAt** | [**OffsetDateTime**](OffsetDateTime.md) |  | 
 
