@@ -1,11 +1,12 @@
 # DealerApi
 
-All URIs are relative to *https://app.statflo.com*
+All URIs are relative to *http://localhost*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**dealerGet**](DealerApi.md#dealerGet) | **GET** /v4/api/dealer/{id} | 
 [**dealerSearch**](DealerApi.md#dealerSearch) | **GET** /v4/api/dealer | 
+[**dealerUpdate**](DealerApi.md#dealerUpdate) | **PUT** /v4/api/dealer/{id} | 
 
 <a name="dealerGet"></a>
 # **dealerGet**
@@ -113,5 +114,57 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
  - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+<a name="dealerUpdate"></a>
+# **dealerUpdate**
+> Dealer dealerUpdate(id, body)
+
+
+
+Update a dealer.
+
+### Example
+```java
+// Import classes:
+//import com.statflo.client.ApiClient;
+//import com.statflo.client.ApiException;
+//import com.statflo.client.Configuration;
+//import com.statflo.client.auth.*;
+//import com.statflo.client.api.DealerApi;
+
+ApiClient defaultClient = Configuration.getDefaultApiClient();
+
+
+DealerApi apiInstance = new DealerApi();
+String id = "id_example"; // String | 
+DealerUpdate body = new DealerUpdate(); // DealerUpdate | 
+try {
+    Dealer result = apiInstance.dealerUpdate(id, body);
+    System.out.println(result);
+} catch (ApiException e) {
+    System.err.println("Exception when calling DealerApi#dealerUpdate");
+    e.printStackTrace();
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **String**|  |
+ **body** | [**DealerUpdate**](DealerUpdate.md)|  | [optional]
+
+### Return type
+
+[**Dealer**](Dealer.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
