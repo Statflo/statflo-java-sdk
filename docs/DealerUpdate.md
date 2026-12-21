@@ -13,4 +13,5 @@ Name | Type | Description | Notes
 **city** | **String** |  |  [optional]
 **province** | **String** |  |  [optional]
 **postalCode** | **String** |  |  [optional]
+**csContactSlack** | **List&lt;String&gt;** |  | 
 **features** | **List&lt;Integer&gt;** |  | 
